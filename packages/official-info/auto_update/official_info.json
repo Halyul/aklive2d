@@ -1,6 +1,7 @@
 {
-    "length": 101,
+    "length": 103,
     "dates": [
+        "2026-12",
         "2026-10",
         "2026-07",
         "2026-04",
@@ -42,6 +43,28 @@
         "2020-01"
     ],
     "info": [
+        {
+            "operatorName": "逻各斯",
+            "skinName": {
+                "zh-CN": "栖玄羽",
+                "en-US": "Under Wings of Shadow"
+            },
+            "type": "skin",
+            "link": "https://ak.hypergryph.com/archive/dynamicCompile/0451.html",
+            "id": 451,
+            "date": "2026-12"
+        },
+        {
+            "operatorName": "阿米娅",
+            "skinName": {
+                "zh-CN": "溶溶月",
+                "en-US": "Rippling Moonlight"
+            },
+            "type": "skin",
+            "link": "https://ak.hypergryph.com/archive/dynamicCompile/1116.html",
+            "id": 1116,
+            "date": "2026-12"
+        },
         {
             "operatorName": "薇薇安娜",
             "skinName": {
